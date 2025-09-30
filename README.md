@@ -51,6 +51,10 @@ A mesmerizing loading animation with sequential bouncing circles.
 - `Transform.scale` and `Opacity` widgets
 - `Curves.elasticOut` for bouncy effect
 
+## 🎥 Video
+
+https://github.com/user-attachments/assets/671b76cf-2706-4d36-80a1-196136ef27e8
+
 ## 🛠️ Technical Stack
 
 - **Framework**: Flutter 3.9.2+
